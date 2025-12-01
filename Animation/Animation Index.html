@@ -1,0 +1,244 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tables Assignment</title>
+	<link href="../../Content Creating/css/my-google-fonts.css" rel="stylesheet"
+		  type="text/css">
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } body {
+        background: whitesmoke;
+    } #page {
+        width: 928px;
+        height: auto;
+        background: white;
+        border: 1px solid darkgray;
+		box-shadow: 1px 2px 6px gray;
+		margin: 0 auto;
+    } main {
+        width: 78%;
+        margin: 36px auto;
+    } header img {
+        width: 100%;
+    } header h1 {
+			text-align: center;
+			margin-top: 30px;
+            font: 32pt/1.4em 'Montserrat';
+			text-transform: uppercase;
+			text-shadow: 2px 2px 6px skyblue;
+		
+    } 
+				h2 {
+			text-align: center;
+			
+            font: 10pt/2.4em 'Montserrat';
+			font-weight: 200;
+			text-transform: uppercase;
+		} header p {
+        margin-top: 30px;
+		font: 11pt/1.4em 'Lexend';
+        width: 65ch;
+        margin: 24px auto;
+    } main {
+        width: 80%;
+        height: auto;
+        min-height: 624px;
+    } main figure {
+        width: 200px;
+        height: auto;
+        margin: 18px;
+    } main img {
+        width: 200px;
+        height: auto;
+        border: 1px solid dimgray;
+        box-shadow: 2px 3px 6px gray;
+    } figcaption {
+        font: 12pt/1.4em Georgia, serif;
+        text-align: center;
+    } li {
+        width: 20%;
+        height: 35px;
+        border-radius: 6px;
+        list-style: none;
+        text-align: center;
+        font: 14pt/1.8em Lexend, sans-serif;
+        background: rgba(125,147,151,0.50);
+        margin: 0 auto;
+        display: block;
+    } a li {
+        color: black;
+    } a li:hover {
+        background: lightgray;
+    } li:last-child {
+        border-left: 1px solid white;
+    } ul li ul li {
+        visibility: hidden;
+        width: 100%;
+        float: none;
+    } ul li:hover li {
+        visibility: visible;
+    } a {
+        text-decoration: none;
+    } table {
+        border-collapse: collapse;
+        border: 1px solid gray;
+        padding: 6px;
+        margin: 24px auto;
+            font: 12pt/2.4em 'Montserrat';
+        background: url("../andre-ghosted.jpg");
+        background-size: cover;
+        background-position: center;
+    } tr:nth-child(odd) {
+        background: rgba(255,255,255,0.5);
+    } td {
+        padding: 15px 65px;
+		        text-align: center;
+		font: 11pt/1.4em 'Lexend';
+    } th {
+        position: sticky;
+				text-transform: uppercase;
+        top: 0;
+        background: whitesmoke;
+    } footer {
+        width: 80%;
+        height: auto;
+        min-height: 100px;
+        margin: 0 auto 48px auto;
+        // border: 1px dashed dimgray;
+    } footer p {
+        margin-top: 30px;
+		font: 11pt/1.4em 'Lexend';
+    } footer h2 {
+            font: 16pt/1.4em 'Montserrat';
+			text-transform: uppercase;
+			text-shadow: 2px 2px 6px skyblue;
+        text-align: center;
+    }
+	#light {
+        width: 150px;
+        position: relative;
+		margin-left: 250px;
+        z-index: 1;
+        top: 0vh;
+        left: 10vw;
+        animation-name: rise;
+        animation-duration: 10s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+        animation-delay: 2s;
+    } @keyframes rise {
+        0% {top: 0vh; transform: rotate(0deg);}
+		20% {transform: rotate(10deg);}
+		40% {transform: rotate(-10deg);}
+        60% {transform: rotate(10deg);}
+        80% {transform: rotate(-10deg);}
+		95% {opacity: 100}
+		100% {transform: rotate(360deg);}
+        100% {top: -185vh;}
+		100% {opacity: 0}
+    }
+</style>
+</head>
+<body>
+    <div id="page">
+        <header>
+            <img src="banner-page 2.jpg">
+            <h1>LIST OF WELL KNOWN CREATORS</h1>
+			<h2>Animation practice demo</h2>
+            <p>Content creating is a great way to connect with your audience and learn more from other creators. Here is a list of some top, well known creators that you could take a look at!</p>
+        </header>
+        <main>
+<table border="0">
+  <tbody><tr>
+      <th>#</th>
+      <th>Creator name</th>
+      <th>Followers</th>
+  </tr>
+  <tr>
+    <td>1.</td>
+    <td>Cristiano Ronaldo</td>
+    <td>Over 668 million followers.</td>
+  </tr>
+  <tr>
+    <td>2.</td>
+    <td>Selena Gomez</td>
+    <td>Over 416 million followers.</td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td>Kylie Jenner</td>
+    <td>Over 392 million followers.</td>
+  </tr>
+  <tr>
+    <td>4.</td>
+    <td>Dwayne Johnson</td>
+    <td>Over 391 million followers.</td>
+  </tr>
+  <tr>
+    <td>5.</td>
+    <td>Ariana Grande</td>
+    <td>Over 373 million followers.</td>
+  </tr>
+  <tr>
+    <td>6.</td>
+    <td>Kim Kardashian</td>
+    <td>Over 364 million followers.</td>
+  </tr>
+  <tr>
+    <td>7.</td>
+    <td>Taylor Swift</td>
+    <td>Over 283 million followers.</td>
+  </tr>
+  <tr>
+    <td>8.</td>
+    <td>Charli D'Amelio</td>
+    <td>Over 41 million followers.</td>
+  </tr>
+  <tr>
+    <td>9.</td>
+    <td>Addison Rae</td>
+    <td>Over 36 million followers.</td>
+  </tr>
+  <tr>
+    <td>10.</td>
+    <td>Huda Katton</td>
+    <td>Over 54 million followers.</td>
+  </tr>
+  <tr>
+    <td>11.</td>
+    <td>Lele Pons</td>
+    <td>Over 50 million followers.</td>
+  </tr>
+  <tr>
+    <td>12.</td>
+    <td>Adam Sandler</td>
+    <td>Over 24 million followers.</td>
+  </tr>
+  <tr>
+    <td>13.</td>
+    <td>Kevin James</td>
+    <td>Over 2 million followers.</td>
+  </tr>
+</tbody></table>
+</main>
+    <footer>
+        <h2>About</h2>
+        <p>For this assignment, I had to create a unique animation of an object related to my website using the keyframes function. I tried using a png image, but had trouble removing the background so I apologize about that.</p>
+    </footer>
+		<img id="light" src="Ring light png.png">
+</div>
+
+
+</body>
+</html>
